@@ -1,0 +1,509 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.Topmenu{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 100px;
+    box-shadow: 2px 2px 2px gray;
+    position: fixed;
+    z-index: 3;
+    margin-top: 0;
+    background-color: white;
+}
+.Topmenu p{
+    color: black;
+}
+.menu_center{
+    display: flex;
+    gap: 30px;
+}
+.Menu_B{
+    display: none;
+}
+
+.selection1{
+    position: relative;
+    top: 103px;
+    width: 100%;
+    height: 500px;
+    background-color: #FFF7F4;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.selection1 span{
+    color: #FF5300;
+}
+p{
+    color: gray;
+}
+.left_1{
+    width: 43%;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+.right_1 img{
+    width: 500px;
+    height: 400px;
+}
+.selection1 button{
+    width: 120px;
+    padding: 10px 20px;
+    background-color: #FF5300;
+    color: white;
+    border-radius: 5px;
+    border-color: #FF5300;
+    box-shadow:2px 2px 10px  #FF5300;
+}
+.left_1_1{
+    display: none;
+}
+
+.selection2{
+    height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.selection2 span{
+    color: #FF5300;
+}
+.selection2 button{
+    width: 120px;
+    padding: 10px 20px;
+    background-color: #FF5300;
+    color: white;
+    border-radius: 5px;
+    border-color: #FF5300;
+    box-shadow:2px 2px 10px  #FF5300;
+}
+.select_2{
+    position: relative;
+    top: -80px;
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.One_2{
+    padding: 20px;
+    text-align: center;
+    box-shadow: 1px 1px 5px rgb(163, 162, 162);
+}
+.selection3{
+    width: 100%;
+    height: 500px;
+    background-color: #FFF7F4;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.left_3{
+    width: 40%;
+}
+.right_3{
+    text-align: center;
+    display: grid;
+    grid-template: repeat(2, 150px) / repeat(2, 1fr);
+    gap: 20px;
+}
+.grid{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+   padding: 20px;
+    background-color: white;
+    box-shadow: 2px 2px 5px grey;
+}
+.selection3 button{
+    width: 120px;
+    padding: 10px 20px;
+    background-color: #FF5300;
+    color: white;
+    border-radius: 5px;
+    border-color: #FF5300;
+    box-shadow:2px 2px 10px  #FF5300;
+}
+.selection3 span{
+    color: #FF5300;
+}
+.selection4{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+.memberes{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+}
+.I{
+    gap: 20px;
+    box-shadow: 2px 2px 5px  gray;
+    padding-bottom: 30px;
+}
+.selection4 span{
+    color: #FF5300;
+}
+.selection5{
+    width: 100%;
+    height: 450px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFF7F4;
+}
+.center_5{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.LL{
+    text-align: start;
+    background-color: #FF5300;
+    width: 35%;
+    padding: 30px;
+    color: white;
+}
+.LL p{
+    color: aliceblue;
+}
+.selection5 span{
+    color: #FF5300;
+}
+.selection6{
+    width: 100%;
+    height: 500px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.select_6{
+    width: 40%;
+    height: 250px;
+    text-align: left;
+    padding: 20px;
+    display: flex;
+    box-shadow: 2px 2px 5px grey;
+    flex-direction: column;
+}
+.sele_6{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.Bottom_6{
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+.cent{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.selection6 span{
+    color: #FF5300;
+}
+.selection7{
+    width: 100%;
+    height: 400px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.center_7 img{
+    width: 90px;
+    height: 90px;
+}
+.center_7{
+    text-align: left;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.start_7{
+    padding: 10px;
+    width: 25%;
+    box-shadow: 2px 2px 5px gray;
+
+}
+.IMG{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+}
+.selection7 span{
+    color: #FF5300;
+}
+.selection8{
+    width: 100%;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.selection8 span{
+    color: #FF5300;
+}
+input{
+    padding: 15px 50px;
+    border: none;
+    box-shadow: 2px 2px 5px grey;
+}
+.TXT{
+    width: 100%;
+    height: 150px;
+    border: none;
+    box-shadow: 2px 2px 5px grey;
+}
+input[type="submit"]{
+    width: 100%;
+    background-color: #FF5300;
+    color: aliceblue;
+    padding: 20px;
+}
+.map{
+    padding: 25px;
+}
+.map img{
+    width: 100%;
+    height: 400px;
+}
+.IMGS{
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.selection9{
+    width: 100%;
+    height: 300px;
+    background-color: #373737;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.selection9 p{
+    color: white;
+}
+.LOGOS{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.selection9 input{
+    border: 2px solid #FF5300;
+    background-color: #373737;
+    padding: 15px 40px;
+    box-shadow: none;
+}
+.Lish{
+    width: 63px;
+    height: auto;
+}
+.Lish{
+    position: relative;
+    left: -68px;
+    top: 19px;
+}
+.End{
+    background-color: #FF5300;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 400px;
+}
+.The{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.End p{
+    color: aliceblue;
+}
+
+@media (max-width: 500px) {
+    .Topmenu{
+        justify-content: space-around;
+        width: 100%;
+    }
+    .menu_center{
+        display: none;
+    }
+    .Menu_B{
+        display: block;
+        font-size: 30px;
+    }
+    .selection1{
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+    }
+    .left_1{
+        display: none;
+    }
+    .right_1 img{
+        padding: 20px;
+        width: 80%;
+        height: auto;
+    }
+    .left_1_1{
+        padding: 20px;
+        display: block;
+        text-align: center;
+    }
+    .selection2{
+        margin-top: 100px;
+        text-align: center;
+        width: 100%;
+        flex-direction: column;
+    }
+    .left2 img{
+        width: 100%;
+        height: auto;
+    }
+    .select_2{
+        margin-top: 420px;
+        flex-direction: column;
+    }
+    .One_2{
+        padding: 20px;
+        width: 80%;
+    }
+    .selection3{
+        margin-top: 300px;
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+    }
+    .left_3{
+        width: 80%;
+        padding: 20px;
+        text-align: center;
+    }
+    .right_3{
+        flex-direction: column;
+        grid-template: repeat(4, 150px) / repeat(1, 1fr);
+        width: 80%;
+    }
+    .selection4{
+        margin-top: 600px;
+        flex-direction: column;
+    }
+    .memberes{
+        flex-direction: column;
+    }
+    .selection5{
+        margin-top: 600px;
+        height: 500px;
+        flex-direction: column;
+    }
+    .LL{
+        width: 100%;
+    }
+    .L2{
+        display: none;
+    }
+    .selection6{
+        flex-direction: column;
+    }
+    .cent{
+        flex-direction: column;
+    }
+    .selecttt{
+        display: none;
+    }
+    .select_6{
+        width: 80%;
+    }
+    .selection7{
+        margin-top: 200px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .center_7{
+        flex-direction: column;
+    }
+    .start_7{
+        width: 70%;
+    }
+    .selection8{
+        text-align: center;
+        margin-top: 300px;
+        flex-direction: column;   
+    }
+    .Form{
+        width: 80%;
+        flex-direction: column;
+        gap: 30px;
+    }
+    input{
+        width: 70%;
+    }
+    .map{
+       width: 1005;
+    }
+    .map img{
+        margin-top: 70px;
+        width: 100%;
+        height: auto;
+    }
+    .IMGS img{
+        width: 80px;
+        height: auto;
+    }
+    .selection9{
+        height: auto;
+        flex-direction: column;
+    }
+    .se9{
+        width: 80%;
+        padding: 20px;
+    }
+    .Lish{
+        position: relative;
+        top: -50px;
+        left: 238px;
+    }
+    .AR{
+        display: none;
+    }
+    .End{
+        text-align: center;
+        align-items: center;
+        padding: 10px;
+        height: 80px;
+        font-size: 20px;
+        flex-direction: column;
+    }
+
+
+}
